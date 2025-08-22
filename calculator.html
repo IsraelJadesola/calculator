@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+    
+</head>
+
+<body>
+    <div class="main">
+        <h1>Eazy's Calculator</h1>
+        <section class="sec1">
+            <span id="displayer"></span>
+            <input type="number" id="display" placeholder="answer here..">
+        </section>
+        <section>
+            <p>
+                <button onclick="calc()">1</button>
+                <button onclick="calc2()">2</button>
+                <button onclick="calc3()">3</button>
+            </p>
+            <p>
+                <button onclick="calc4()">4</button>
+                <button onclick="calc5()">5</button>
+                <button onclick="calc6()">6</button>
+            </p>
+            <p>
+                <button onclick="calc7()">7</button>
+                <button onclick="calc8()">8</button>
+                <button onclick="calc9()">9</button>
+            </p>
+            <p>
+                <button onclick="calc0()">0</button>
+                <button onclick="calcMinus()">-</button>
+                <button onclick="calcPlus()">+</button>
+            </p>
+            <p>
+                <button onclick="calcMultiply()">x</button>
+                <button onclick="calcDivide()">/</button>
+                <button onclick="calcPower2()">x<sup>2</sup></button>
+            </p>
+            <p>
+                <button onclick="equal()">=</button>
+                <button onclick="clearer()">CLEAR</button>
+            </p>
+        </section>
+    </div>
+
+    <script src="claculator.js"></script>
+</body>
+
+</html>
